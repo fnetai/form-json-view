@@ -1,0 +1,11 @@
+targets:
+  - name: npm
+    enabled: true
+    params:
+      name: "@flownet/form-json-view"
+      version: 0.2.9
+  - name: gcs
+    enabled: true
+    params:
+      name: "@flownet/form-json-view"
+      version: 0.2.9

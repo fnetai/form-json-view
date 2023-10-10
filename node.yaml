@@ -1,0 +1,4 @@
+name: form-json-view
+features:
+  form: true
+  cli: false
