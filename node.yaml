@@ -1,4 +1,4 @@
 name: form-json-view
-features:
-  form: true
-  cli: false
+
+npm::name: "@flownet/form-json-view"
+s::repo.url: https://gitlab.com/fnetai/form-json-view.git
