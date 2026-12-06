@@ -1,7 +1,7 @@
 name: form-json-view
 
 npm::name: "@fnet/form-json-view"
-s::repo.url: https://gitlab.com/fnetai/form-json-view.git
+s::repo.url: https://github.com/fnetai/form-json-view.git
 
 features:
   cli: false
