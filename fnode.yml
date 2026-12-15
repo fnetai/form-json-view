@@ -4,6 +4,7 @@ npm::name: "@fnet/form-json-view"
 s::repo.url: https://github.com/fnetai/form-json-view.git
 
 features:
+  s::runtime.type: bun
   cli: false
   app: false
 
